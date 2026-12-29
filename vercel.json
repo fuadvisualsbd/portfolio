@@ -3,12 +3,17 @@
   "redirects": [
     {
       "source": "/projects.html",
-      "destination": "/#fuad-visuals",
+      "destination": "https://fv-labs.pages.dev/#fuad-visuals",
       "permanent": true
     },
     {
       "source": "/projects",
-      "destination": "/#fuad-visuals",
+      "destination": "https://fv-labs.pages.dev/#fuad-visuals",
+      "permanent": true
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "https://fv-labs.pages.dev/$1#moved=1",
       "permanent": true
     }
   ]
